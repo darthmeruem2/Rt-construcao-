@@ -6,4 +6,4 @@ A página principal é `src/index.html`, com as imagens em `src/assets/`. Para t
 
 As seis imagens originais do site foram recuperadas da publicação na Vercel e conferidas byte a byte (SHA-1 idêntico ao da implantação).
 
-A seção "Materiais de construção" usa fotos de domínio público listadas em `CREDITOS-FOTOS.md`.
+A seção "Materiais de construção" usa fotos de produtos dos fabricantes, listadas em `CREDITOS-FOTOS.md`.
