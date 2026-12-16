@@ -51,4 +51,4 @@ Fotos de banco de imagens em domínio público (CC0), recortadas e convertidas p
 
 ## Carrossel do topo
 
-`loja-1.webp` a `loja-5.webp`: fotos da própria loja (fachada, entrada, interior, balcão e corredor), enviadas pelo cliente. A fachada abre o carrossel.
+`loja-2.webp` a `loja-5.webp`: fotos da própria loja (entrada, interior, balcão e corredor), enviadas pelo cliente, ampliadas para 1.600 px com nitidez, contraste e saturação levemente realçados.
