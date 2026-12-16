@@ -48,3 +48,7 @@ Fotos de banco de imagens em domínio público (CC0), recortadas e convertidas p
 | `deposito-tintas.webp` | Rolo de pintura na parede | WordPress Photo Directory: https://wordpress.org/photos/photo/8756a21a02/ | CC0 |
 | `deposito-entrega.webp` | Caminhão com sacos de cimento | Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Cements_bags.jpg | CC0 |
 | `deposito-pilha.webp` | Monte de tijolos (fundo do contato) | WordPress Photo Directory: https://pd.w.org/2025/11/7276914117553a326.01320649-2048x1536.jpg | CC0 |
+
+## Carrossel do topo
+
+`loja-1.webp` a `loja-5.webp`: fotos da própria loja (fachada, entrada, interior, balcão e corredor), enviadas pelo cliente. A fachada abre o carrossel.
